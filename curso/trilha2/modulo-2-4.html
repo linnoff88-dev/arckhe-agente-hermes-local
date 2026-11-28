@@ -4,29 +4,29 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="hermes-local" name="inema-course"/>
+<meta content="hermes-local" name="arckhe-course"/>
 <title>Modulo 2.4 · O modelo do agente: Qwen 3 Coder 64k | Hermes Local</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='arckhe-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'arckhe-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--arckhe-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -39,7 +39,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
   </script>
-<script data-inema-manifest="" type="application/json">
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "hermes-local",
     "tracks": [
@@ -139,8 +139,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s} .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/agente-hermes-local/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/agente-hermes-local/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Pular para o conteudo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -148,44 +148,44 @@
 <div class="flex items-center space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🔒</span><span class="font-bold text-lg hidden sm:inline">Hermes Local</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Mao na massa</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Projetos</span></a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Minha jornada" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span><span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span></button>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-journey-open="" title="Minha jornada" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span><span class="arckhe-journey-badge hidden" data-count="0" data-arckhe-journey-badge=""></span></button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Aparencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Aparencia</span></button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
-<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Escuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Foco</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-appearance-toggle="[data-arckhe-appearance]" title="Aparencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Aparencia</span></button>
+<div class="arckhe-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-arckhe-appearance="">
+<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="arckhe-dark">Escuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="foco">Foco</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="contraste">Alto contraste</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Leitura</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Fonte</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="leitura">Leitura</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Tamanho</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="125">A++</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Confortavel</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Entrelinha</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.7">Confortavel</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Emerald"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Teal"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="arckhe-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-arckhe-set-accent="emerald" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-arckhe-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-arckhe-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-arckhe-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-arckhe-set-accent="teal" title="Teal"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-arckhe-set-accent="rose" title="Rose"></button>
 </div></div>
 </div>
 </div>
@@ -220,30 +220,30 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Indice da pagina" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Secao <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Indice da pagina" class="lg:sticky lg:top-20" data-arckhe-toc="">
+<p class="text-sm text-neutral-400 mb-2">Secao <span class="arckhe-toc-pos" data-arckhe-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-1">1. Por que outro modelo</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-2">2. O que e o Qwen 3 Coder</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-3">3. O truque do num_ctx</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-4">4. Criar o modelo derivado</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-5">5. Conferir que deu certo</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-6">6. 64k custa memoria</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-1">1. Por que outro modelo</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-2">2. O que e o Qwen 3 Coder</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-3">3. O truque do num_ctx</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-4">4. Criar o modelo derivado</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-5">5. Conferir que deu certo</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-6">6. 64k custa memoria</a></li>
 </ol>
-<div aria-label="Progresso do modulo 2.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:2-4" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-blue-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progresso do modulo 2.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-arckhe-meter="modulo:2-4" role="progressbar">
+<div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="arckhe-bar__fill h-full bg-blue-500" data-arckhe-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose" data-inema-module="2-4" data-inema-track="2" id="modulo-2-4">
+<div class="lg:flex-1 min-w-0 arckhe-prose" data-arckhe-module="2-4" data-arckhe-track="2" id="modulo-2-4">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-1" id="topico-1">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">❓ Por que o agente exige outro modelo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t1-p1">No modulo 2.3 voce baixou um modelo "rapido" e conversou com ele. Para <strong>bater papo</strong>, ele e perfeito. Mas o Hermes nao quer so conversar — ele quer <strong class="text-blue-400">agir</strong>: ler arquivos, rodar comandos, lembrar do que ja fez e planejar os proximos passos. Tudo isso ocupa a janela de contexto. Por isso o agente precisa de um modelo com <strong>64k de contexto</strong>, e nao do modelo padrao.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t1-p1">No modulo 2.3 voce baixou um modelo "rapido" e conversou com ele. Para <strong>bater papo</strong>, ele e perfeito. Mas o Hermes nao quer so conversar — ele quer <strong class="text-blue-400">agir</strong>: ler arquivos, rodar comandos, lembrar do que ja fez e planejar os proximos passos. Tudo isso ocupa a janela de contexto. Por isso o agente precisa de um modelo com <strong>64k de contexto</strong>, e nao do modelo padrao.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">Lembrete:</strong> "janela de contexto" e a memoria de trabalho do modelo — quanto texto ele consegue manter em mente de uma vez. Vimos isso na Trilha 1 (modulo 1.4). 64k tokens equivalem, grosso modo, a 25-30 mil palavras de espaco de trabalho.</p>
 </div>
@@ -275,19 +275,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Modelo dedicado</span><p class="text-sm text-neutral-400 mt-1">Um modelo so para o trabalho do agente.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-2" id="topico-2">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">🔎 O que e o Qwen 3 Coder</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t2-p1">O <strong class="text-blue-400">Qwen 3 Coder</strong> e um modelo aberto da familia Qwen, treinado com foco em <strong>codigo e tarefas de agente</strong>: ler arquivos, seguir instrucoes tecnicas, escrever e corrigir programas. Ele e exatamente o tipo de modelo que um SO de IA quer por baixo, porque a maior parte do trabalho do agente e "mexer em arquivos e rodar coisas".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t2-p1">O <strong class="text-blue-400">Qwen 3 Coder</strong> e um modelo aberto da familia Qwen, treinado com foco em <strong>codigo e tarefas de agente</strong>: ler arquivos, seguir instrucoes tecnicas, escrever e corrigir programas. Ele e exatamente o tipo de modelo que um SO de IA quer por baixo, porque a maior parte do trabalho do agente e "mexer em arquivos e rodar coisas".</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que ele e a base do agente</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -308,19 +308,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Modelo base</span><p class="text-sm text-neutral-400 mt-1">A partir dele criamos uma versao 64k.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-3" id="topico-3">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🧩 O truque do num_ctx (o Modelfile)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t3-p1">Aqui esta a sacada: voce <strong>nao precisa</strong> de outro download para ter mais contexto. Voce pega o modelo que ja existe e cria uma "receita" que diz ao Ollama: <strong class="text-blue-400">use este modelo, mas com a janela aberta em 64k</strong>. Essa receita e um arquivo chamado <strong>Modelfile</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t3-p1">Aqui esta a sacada: voce <strong>nao precisa</strong> de outro download para ter mais contexto. Voce pega o modelo que ja existe e cria uma "receita" que diz ao Ollama: <strong class="text-blue-400">use este modelo, mas com a janela aberta em 64k</strong>. Essa receita e um arquivo chamado <strong>Modelfile</strong>.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">Novo aqui?</strong> Um <strong>Modelfile</strong> e um arquivo de texto com instrucoes para o Ollama montar um modelo. Pense numa receita: a linha <code class="text-blue-400">FROM</code> diz qual modelo e a base; <code class="text-blue-400">PARAMETER</code> ajusta um comportamento. Aqui mexemos so no <code class="text-blue-400">num_ctx</code> (numero de tokens de contexto).</p>
 </div>
@@ -343,19 +343,19 @@ PARAMETER num_ctx 65536</code></pre>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">65536</span><p class="text-sm text-neutral-400 mt-1">64k em tokens (64 × 1024).</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-4" id="topico-4">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">🏗️ Criar o modelo derivado</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t4-p1">Com o Modelfile salvo, um unico comando monta o novo modelo. O Ollama le a receita, reaproveita os pesos que ja estao no seu disco (nao baixa de novo) e registra um modelo novo chamado <strong class="text-blue-400">qwen3-coder-64k</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t4-p1">Com o Modelfile salvo, um unico comando monta o novo modelo. O Ollama le a receita, reaproveita os pesos que ja estao no seu disco (nao baixa de novo) e registra um modelo novo chamado <strong class="text-blue-400">qwen3-coder-64k</strong>.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-base font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">🎯</span> Objetivo</h3>
 <p class="text-sm text-neutral-300 mb-4">Rode este comando na <strong>mesma pasta</strong> onde o arquivo Modelfile esta. O <code class="text-blue-400">-f Modelfile</code> diz qual receita usar; <code class="text-blue-400">qwen3-coder-64k</code> e o nome que o seu novo modelo vai ter.</p>
@@ -378,19 +378,19 @@ PARAMETER num_ctx 65536</code></pre>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">qwen3-coder-64k</span><p class="text-sm text-neutral-400 mt-1">O nome do novo modelo derivado.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-5" id="topico-5">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">✅ Conferir que deu certo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t5-p1">Antes de plugar no Hermes, vale provar que o modelo existe e que ele realmente esta com 64k. Dois comandos resolvem: um lista os modelos, o outro mostra os detalhes — incluindo o <strong class="text-blue-400">context length</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t5-p1">Antes de plugar no Hermes, vale provar que o modelo existe e que ele realmente esta com 64k. Dois comandos resolvem: um lista os modelos, o outro mostra os detalhes — incluindo o <strong class="text-blue-400">context length</strong>.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-base font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">🎯</span> Objetivo</h3>
 <p class="text-sm text-neutral-300 mb-4">Confirmar que <code class="text-blue-400">qwen3-coder-64k</code> aparece na lista e inspecionar o contexto dele.</p>
@@ -436,19 +436,19 @@ ollama show qwen3-coder-64k</code></pre>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Verificar antes</span><p class="text-sm text-neutral-400 mt-1">Provar o 64k antes de conectar ao Hermes.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-6" id="topico-6">
+<section class="mb-16" data-arckhe-topic="modulo-2-4#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">⚖️ 64k custa memoria</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t6-p1">Nao ha almoco gratis: abrir a janela para 64k <strong class="text-blue-400">consome mais RAM</strong>. Quanto maior o contexto, mais memoria o Ollama reserva para guardar tudo o que o modelo esta "lendo" ao mesmo tempo. Por isso a regra do headroom (modulo 2.2) volta a valer aqui.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m2-4-t6-p1">Nao ha almoco gratis: abrir a janela para 64k <strong class="text-blue-400">consome mais RAM</strong>. Quanto maior o contexto, mais memoria o Ollama reserva para guardar tudo o que o modelo esta "lendo" ao mesmo tempo. Por isso a regra do headroom (modulo 2.2) volta a valer aqui.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> O erro a evitar</h3>
 <p class="text-neutral-300 text-sm">Forcar 64k numa maquina justa de RAM pode deixar o modelo lento ou fazer o sistema usar disco como memoria (swap). Se travar, reduza o <code class="text-red-400">num_ctx</code> (ex.: 32768) ou use um modelo base menor. Contexto e potencia, mas peso tambem.</p>
@@ -465,19 +465,19 @@ ollama show qwen3-coder-64k</code></pre>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Ajuste o num_ctx</span><p class="text-sm text-neutral-400 mt-1">Reduza para 32768 se faltar memoria.</p></div>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-4#q1">
+<div class="arckhe-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-arckhe-check="modulo-2-4#q1">
 <p class="font-medium mb-4">Auto-checagem (opcional): por que criamos o qwen3-coder-64k em vez de usar o modelo de chat padrao?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque o modelo de chat e proibido pelo Hermes.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque o agente precisa de 64k de contexto, e abrimos essa janela com um Modelfile (num_ctx 65536) em cima de um modelo que ja temos.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque o qwen3-coder-64k e um download totalmente novo e mais rapido.</button>
+<div class="arckhe-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="0" type="button">Porque o modelo de chat e proibido pelo Hermes.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="1" type="button">Porque o agente precisa de 64k de contexto, e abrimos essa janela com um Modelfile (num_ctx 65536) em cima de um modelo que ja temos.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="2" type="button">Porque o qwen3-coder-64k e um download totalmente novo e mais rapido.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-arckhe-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done">Lido ✓</span>
 </button>
 </div>
 </section>
@@ -508,7 +508,7 @@ ollama show qwen3-coder-64k</code></pre>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🔒 Agente Hermes + Ollama — Seu SO de IA 100% Privado</p>
-<p>Modulo 2.4 · Trilha 2 · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Modulo 2.4 · Trilha 2 · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a> · 2026</p>
 </div>
 </footer>
 <script>
@@ -524,7 +524,7 @@ ollama show qwen3-coder-64k</code></pre>
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHé AI&&ARCKHé AI.setPref){ ARCKHé AI.setPref('theme', html.classList.contains('dark')?'arckhe-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -532,10 +532,10 @@ ollama show qwen3-coder-64k</code></pre>
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: false }); }
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') { window.ARCKHé AI.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-4#q1', {
+      if (window.ARCKHé AI && ARCKHé AI.registerCheck) {
+        ARCKHé AI.registerCheck('modulo-2-4#q1', {
           answer: 1,
           explain: {
             0: 'Nao — o Hermes nao proibe o modelo de chat; ele so precisa de um modelo com 64k para trabalhar bem.',

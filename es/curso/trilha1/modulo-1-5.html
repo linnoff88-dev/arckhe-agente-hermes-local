@@ -4,29 +4,29 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="hermes-local" name="inema-course"/>
+<meta content="hermes-local" name="arckhe-course"/>
 <title>Módulo 1.5 · La disyuntiva: privacidad, rendimiento y precio | Hermes Local</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='arckhe-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'arckhe-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--arckhe-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -39,7 +39,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
   </script>
-<script data-inema-manifest="" type="application/json">
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "hermes-local",
     "tracks": [
@@ -135,8 +135,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s} .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/agente-hermes-local/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/agente-hermes-local/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Ir al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -144,44 +144,44 @@
 <div class="flex items-center space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🔒</span><span class="font-bold text-lg hidden sm:inline">Hermes Local</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span><span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span></button>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-journey-open="" title="Mi recorrido" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span><span class="arckhe-journey-badge hidden" data-count="0" data-arckhe-journey-badge=""></span></button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span></button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
-<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-appearance-toggle="[data-arckhe-appearance]" title="Apariencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span></button>
+<div class="arckhe-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-arckhe-appearance="">
+<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="arckhe-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="contraste">Alto contraste</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="leitura">Lectura</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Tamaño</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Tamaño</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="125">A++</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.7">Cómodo</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Emerald"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="arckhe-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-arckhe-set-accent="emerald" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-arckhe-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-arckhe-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-arckhe-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-arckhe-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-arckhe-set-accent="rose" title="Rose"></button>
 </div></div>
 </div>
 </div>
@@ -216,30 +216,30 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="índice de la página" class="lg:sticky lg:top-20" data-arckhe-toc="">
+<p class="text-sm text-neutral-400 mb-2">Sección <span class="arckhe-toc-pos" data-arckhe-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Privacidad</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Rendimiento: hace 1 año</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Precio $0</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Los benchmarks</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Rápido según la máquina</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Dividir el trabajo</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Privacidad</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Rendimiento: hace 1 año</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Precio $0</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Los benchmarks</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Rápido según la máquina</a></li>
+<li><a class="arckhe-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Dividir el trabajo</a></li>
 </ol>
-<div aria-label="Progreso del módulo 1.5" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:1-5" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-emerald-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progreso del módulo 1.5" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-arckhe-meter="modulo:1-5" role="progressbar">
+<div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="arckhe-bar__fill h-full bg-emerald-500" data-arckhe-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose" data-inema-module="1-5" data-inema-track="1" id="modulo-1-5">
+<div class="lg:flex-1 min-w-0 arckhe-prose" data-arckhe-module="1-5" data-arckhe-track="1" id="modulo-1-5">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-1" id="topico-1">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🔐 Privacidad: lo que obtienes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t1-p1">Empecemos por el aspecto en el que lo local gana por goleada: <strong class="text-emerald-400">privacidad</strong>. Cuando el modelo funciona en tu máquina, el texto que escribes, los archivos que abres y las respuestas que recibes <strong>nunca salen de ahí</strong>. No hay servidores de terceros de por medio, no hay registros guardados por una empresa ni políticas de retención que puedan cambiar mañana. El dato es tuyo y sigue siendo tuyo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t1-p1">Empecemos por el aspecto en el que lo local gana por goleada: <strong class="text-emerald-400">privacidad</strong>. Cuando el modelo funciona en tu máquina, el texto que escribes, los archivos que abres y las respuestas que recibes <strong>nunca salen de ahí</strong>. No hay servidores de terceros de por medio, no hay registros guardados por una empresa ni políticas de retención que puedan cambiar mañana. El dato es tuyo y sigue siendo tuyo.</p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">🛡️</span> Los tres «nunca» del entorno local</h3>
 <ul class="space-y-2 text-neutral-300">
@@ -259,19 +259,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Sin revocación</span><p class="text-sm text-neutral-400 mt-1">Nadie te corta el acceso a tu propio modelo.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-2" id="topico-2">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">⚡ Rendimiento: la frontera de "hace 1 año"</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t2-p1">Ahora, el eje en el que lo local pierde —pero pierde menos de lo que imaginas—. Los mejores modelos abiertos que se ejecutan en tu laptop hoy están, en promedio, <strong class="text-emerald-400">a cerca de un año de la frontera</strong> (los modelos de frontera en la nube). La buena noticia: los modelos de frontera actuales son increíblemente buenos, así que «uno de hace un año» sigue siendo excelente para la gran mayoría de las tareas del día a día.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t2-p1">Ahora, el eje en el que lo local pierde —pero pierde menos de lo que imaginas—. Los mejores modelos abiertos que se ejecutan en tu laptop hoy están, en promedio, <strong class="text-emerald-400">a cerca de un año de la frontera</strong> (los modelos de frontera en la nube). La buena noticia: los modelos de frontera actuales son increíblemente buenos, así que «uno de hace un año» sigue siendo excelente para la gran mayoría de las tareas del día a día.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Escalera del tiempo: la frontera en la nube avanza un peldaño cada año; el modelo local queda un peldaño atrás, pero en el nivel de la frontera de hace un año, que sigue siendo muy alto" class="w-full h-auto" role="img" viewbox="0 0 980 230">
 <defs>
@@ -324,19 +324,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Brecha constante</span><p class="text-sm text-neutral-400 mt-1">Lo abierto avanza junto con la frontera; la distancia no crece.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-3" id="topico-3">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">💰 Precio: $0 por uso, para siempre</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t3-p1">El tercer eje: <strong class="text-emerald-400">precio</strong>. En la nube pagas por token: cada pregunta y cada respuesta tienen un medidor en marcha. Localmente, después de descargar el modelo una sola vez, <strong>cada uso es gratuito</strong>. No hay factura a fin de mes ni un «hoy gastaste X dólares». El único costo es el hardware que ya tienes y un poco de energía.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t3-p1">El tercer eje: <strong class="text-emerald-400">precio</strong>. En la nube pagas por token: cada pregunta y cada respuesta tienen un medidor en marcha. Localmente, después de descargar el modelo una sola vez, <strong>cada uso es gratuito</strong>. No hay factura a fin de mes ni un «hoy gastaste X dólares». El único costo es el hardware que ya tienes y un poco de energía.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Costo: nube vs. local</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -357,19 +357,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Costo de energía</span><p class="text-sm text-neutral-400 mt-1">El único «uso» pagado es la electricidad de tu máquina.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-4" id="topico-4">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">📊 Los benchmarks: leer con ojo crítico</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t4-p1">Aquí la compensación se convierte en <strong>número</strong>. El gráfico de abajo es el <strong class="text-emerald-400">SWE-bench</strong> — una prueba para resolver problemas reales de programación. La puntuación es el porcentaje de tareas que el modelo resuelve por su cuenta. Cuanto más alta, mejor. Vale la pena leerlo con calma: la frontera avanza, pero el modelo que «funciona en la laptop» se acerca lo suficiente como para impresionar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t4-p1">Aquí la compensación se convierte en <strong>número</strong>. El gráfico de abajo es el <strong class="text-emerald-400">SWE-bench</strong> — una prueba para resolver problemas reales de programación. La puntuación es el porcentaje de tareas que el modelo resuelve por su cuenta. Cuanto más alta, mejor. Vale la pena leerlo con calma: la frontera avanza, pero el modelo que «funciona en la laptop» se acerca lo suficiente como para impresionar.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Nuevo por aquí?</strong> "Benchmark" es una prueba estandarizada para comparar modelos con la misma vara. "SWE-bench" mide la capacidad de resolver bugs o tareas reales de software. El número es el porcentaje de tareas resueltas; no lo confundas con una "nota de examen": es difícil, e incluso la frontera del rendimiento no llega al 90%.</p>
 </div>
@@ -379,7 +379,7 @@
 <figcaption class="px-4 py-2 text-xs text-neutral-400 border-t border-dark-600">Fotograma del video (SWE-bench). Qué observar: la diferencia entre el primer puesto (Opus 4.8, modelo de frontera en la nube) y el Qwen 3.6 27B "runs on a laptop" es de ~14.6 puntos: grande en el papel, pequeña en la práctica para la mayoría de las tareas. Ese es el trade-off convertido en número.</figcaption>
 </figure>
 <!-- BOX DE DADOS (blue) -->
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6" data-inema-block="m1-5-t4-p2">
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6" data-arckhe-block="m1-5-t4-p2">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🔢</span> Los números reales (SWE-bench, del video)</h3>
 <div class="space-y-2.5 text-sm">
 <div class="flex items-center gap-3"><span class="w-44 text-neutral-300 flex-shrink-0">Opus 4.8 <span class="text-neutral-500">(frontera)</span></span><span class="flex-1 h-3 rounded-full bg-dark-700 overflow-hidden"><span class="block h-full bg-blue-500" style="width:88.6%"></span></span><span class="w-14 text-right font-mono text-blue-400 font-bold">88.6</span></div>
@@ -399,19 +399,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Mirada crítica</span><p class="text-sm text-neutral-400 mt-1">14 puntos en el papel rara vez se convierten en 14 puntos en TU trabajo.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-5" id="topico-5">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🐢 Tan rápido como tu máquina</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t5-p1">Hay un cuarto eje escondido en el «rendimiento»: <strong class="text-emerald-400">velocidad</strong>. En la nube alquilas GPU gigantes, así que la respuesta es rápida sin importar qué computadora tengas. Localmente, la velocidad depende por completo de la <strong>tu hardware</strong> — el chip, la memoria y el tamaño del modelo. Un modelo más grande en una máquina modesta responderá despacio; el mismo modelo en un chip potente vuela.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t5-p1">Hay un cuarto eje escondido en el «rendimiento»: <strong class="text-emerald-400">velocidad</strong>. En la nube alquilas GPU gigantes, así que la respuesta es rápida sin importar qué computadora tengas. Localmente, la velocidad depende por completo de la <strong>tu hardware</strong> — el chip, la memoria y el tamaño del modelo. Un modelo más grande en una máquina modesta responderá despacio; el mismo modelo en un chip potente vuela.</p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
@@ -437,19 +437,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Ajustable</span><p class="text-sm text-neutral-400 mt-1">Cambiar de modelo cambia la velocidad: «lento» tiene solución.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-6" id="topico-6">
+<section class="mb-16" data-arckhe-topic="modulo-1-5#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">🧩 Dividir el trabajo en porcentajes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t6-p1">La conclusión práctica del trade-off: tú <strong>no elige un lado</strong>. Divides el trabajo. Imagina que el 100% de tus tareas con IA se reparte en partes. Una parte exige privacidad absoluta: usa el modelo local. Otra exige la mejor respuesta posible: usa un modelo de frontera. Otra solo necesita ser rápida y barata: usa el modelo local de nuevo. Cada parte tiene la herramienta ideal, y el secreto es <strong class="text-emerald-400">dirigir</strong> conscientemente.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m1-5-t6-p1">La conclusión práctica del trade-off: tú <strong>no elige un lado</strong>. Divides el trabajo. Imagina que el 100% de tus tareas con IA se reparte en partes. Una parte exige privacidad absoluta: usa el modelo local. Otra exige la mejor respuesta posible: usa un modelo de frontera. Otra solo necesita ser rápida y barata: usa el modelo local de nuevo. Cada parte tiene la herramienta ideal, y el secreto es <strong class="text-emerald-400">dirigir</strong> conscientemente.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Barra del 100% del trabajo dividida en tres partes: la parte más grande se destina al entorno local por privacidad y costo, una parte menor a la frontera en la nube para obtener la máxima calidad, y una parte rápida y económica también en el entorno local" class="w-full h-auto" role="img" viewbox="0 0 980 200">
 <defs>
@@ -489,19 +489,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-emerald-400 font-semibold text-sm">Tres modos</span><p class="text-sm text-neutral-400 mt-1">Vault, Connected y Cloud — el tema del módulo 1.6.</p></div>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-5#q1">
+<div class="arckhe-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-arckhe-check="modulo-1-5#q1">
 <p class="font-medium mb-4">Autocomprobación (opcional): en el SWE-bench del video, ¿cuál es la interpretación honesta de Qwen 3.6 27B "runs on a laptop"?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Obtiene 88.6 y empata con Opus 4.8: el modelo local ya igualó la frontera.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Obtiene 74.0 frente a los 88.6 de Opus 4.8: ~14.6 puntos por debajo, pero cabe en la laptop, funciona sin conexión y cuesta $0: lo bastante cerca para casi todo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Obtiene 61.0, el peor de la lista, así que no vale la pena usarlo en local.</button>
+<div class="arckhe-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="0" type="button">Obtiene 88.6 y empata con Opus 4.8: el modelo local ya igualó la frontera.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="1" type="button">Obtiene 74.0 frente a los 88.6 de Opus 4.8: ~14.6 puntos por debajo, pero cabe en la laptop, funciona sin conexión y cuesta $0: lo bastante cerca para casi todo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="2" type="button">Obtiene 61.0, el peor de la lista, así que no vale la pena usarlo en local.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-arckhe-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done">●</span>
+<span class="arckhe-label-todo">Marcar como leído</span><span class="arckhe-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
@@ -532,7 +532,7 @@
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🔒 Agente Hermes + Ollama — Tu SO de IA 100% privado</p>
-<p>Módulo 1.5 · Ruta 1 · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Módulo 1.5 · Ruta 1 · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a> · 2026</p>
 </div>
 </footer>
 <script>
@@ -548,7 +548,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHé AI&&ARCKHé AI.setPref){ ARCKHé AI.setPref('theme', html.classList.contains('dark')?'arckhe-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -556,10 +556,10 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: false }); }
+    if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') { window.ARCKHé AI.init({ autoResume: false }); }
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-5#q1', {
+      if (window.ARCKHé AI && ARCKHé AI.registerCheck) {
+        ARCKHé AI.registerCheck('modulo-1-5#q1', {
           answer: 1,
           explain: {
             0: 'Nao — o Qwen 3.6 27B faz 74.0, nao 88.6. Quem faz 88.6 e o Opus 4.8 na nuvem. Local nao igualou a fronteira; ficou ~1 ano atras.',

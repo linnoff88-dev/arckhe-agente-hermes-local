@@ -4,29 +4,29 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="hermes-local" name="inema-course"/>
+<meta content="hermes-local" name="arckhe-course"/>
 <title>Ruta 3 · Proyectos | Hermes Local</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='arckhe-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'arckhe-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--arckhe-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -39,7 +39,7 @@
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
   </script>
-<script data-inema-manifest="" type="application/json">
+<script data-arckhe-manifest="" type="application/json">
   {
     "course": "hermes-local",
     "tracks": [
@@ -139,8 +139,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s} .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/agente-hermes-local/curso/trilha3/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/en/curso/trilha3/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agente-hermes-local/es/curso/trilha3/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/agente-hermes-local/curso/trilha3/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/en/curso/trilha3/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agente-hermes-local/es/curso/trilha3/" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Ir al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -150,44 +150,44 @@
 <span class="text-2xl">🔒</span><span class="font-bold text-lg hidden sm:inline">Hermes Local</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Manos a la obra</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Proyectos</span></a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span><span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span></button>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-journey-open="" title="Mi recorrido" type="button"><span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span><span class="arckhe-journey-badge hidden" data-count="0" data-arckhe-journey-badge=""></span></button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span></button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
-<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-appearance-toggle="[data-arckhe-appearance]" title="Apariencia" type="button"><span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span></button>
+<div class="arckhe-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-arckhe-appearance="">
+<div><p class="text-xs text-neutral-400 mb-1.5">Tema</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="arckhe-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-theme="contraste">Alto contraste</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Fuente</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-font="leitura">Lectura</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Tamaño</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Tamaño</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-fontscale="125">A++</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Interlineado</p><div class="arckhe-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-arckhe-set-leading="1.7">Cómodo</button>
 </div></div>
-<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Emerald"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div><p class="text-xs text-neutral-400 mb-1.5">Acento</p><div class="arckhe-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-arckhe-set-accent="emerald" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-arckhe-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-arckhe-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-arckhe-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-arckhe-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-arckhe-set-accent="rose" title="Rose"></button>
 </div></div>
 </div>
 </div>
@@ -257,10 +257,10 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~4h</div><div class="text-xs text-neutral-400">Duración</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Práctico</div><div class="text-xs text-neutral-400">Nivel</div></div>
 </div>
-<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-md" data-inema-meter="trilha:3" role="progressbar">
-<div class="flex items-center justify-between mb-1"><span class="text-xs text-neutral-400">Progreso de la ruta</span><span class="text-xs font-bold text-purple-400" data-inema-meter-pct="">0%</span></div>
-<div class="inema-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 42</span> temas</span>
+<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-md" data-arckhe-meter="trilha:3" role="progressbar">
+<div class="flex items-center justify-between mb-1"><span class="text-xs text-neutral-400">Progreso de la ruta</span><span class="text-xs font-bold text-purple-400" data-arckhe-meter-pct="">0%</span></div>
+<div class="arckhe-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 42</span> temas</span>
 </div>
 </div>
 </header>
@@ -308,12 +308,12 @@
 </section>
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
 <!-- MODULO 3.1 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-1" data-inema-track="3" id="modulo-3-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-1" data-arckhe-track="3" id="modulo-3-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~35 min</span></div>
 <h3 class="text-2xl font-bold mb-2">💬 Proyecto 1: Chat privado 100% local</h3>
 <p class="text-neutral-400 text-sm mb-3">Tu primer proyecto de principio a fin: conseguir un modelo, abrir el chat, desconectar internet y seguir conversando — además de dividir la conversación en dos líneas de razonamiento.</p>
-<div aria-label="Progreso del módulo 3.1" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-1" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.1" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-1" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t31-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- conversar 100% sin conexión</span></div></button><div class="topic-explanation px-6 pb-4" id="t31-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Tener un chat de IA que funcione sin conexión a internet, ejecutándose en tu computadora.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es la prueba más sencilla y directa de que lo local funciona — y la base de todos los demás proyectos.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">Al final, el modelo responde con el Wi-Fi apagado.</p></div></div></div></div>
@@ -326,12 +326,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-1')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-1.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.2 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-2" data-inema-track="3" id="modulo-3-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-2" data-arckhe-track="3" id="modulo-3-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~40 min</span></div>
 <h3 class="text-2xl font-bold mb-2">🤖 Proyecto 2: Agente Hermes ejecutándose localmente (Vault de principio a fin)</h3>
 <p class="text-neutral-400 text-sm mb-3">Conectar el modelo de 64k al Agente Hermes, activar el modo Vault (airgapped) y pedirle al agente que realice una tarea real: todo sin que salga un solo byte de la máquina.</p>
-<div aria-label="Progreso del módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-2" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-2" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t32-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- el agente completo en Vault</span></div></button><div class="topic-explanation px-6 pb-4" id="t32-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Ejecutar el Agente Hermes de principio a fin usando solo el modelo local, en modo Vault (aislado de internet).</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es el «santo grial» del curso: un agente capaz, 100% privado y a $0.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">El agente ejecuta una tarea con Internet desconectado.</p></div></div></div></div>
@@ -344,12 +344,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-2')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-2.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.3 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-3" data-inema-track="3" id="modulo-3-3">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-3" data-arckhe-track="3" id="modulo-3-3">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.3</span><span class="text-xs text-neutral-500">~35 min</span></div>
 <h3 class="text-2xl font-bold mb-2">🧠 Proyecto 3: Memoria, personas y skills</h3>
 <p class="text-neutral-400 text-sm mb-3">Configurar el "SO" del agente: activar la memoria, crear una persona, conectar una skill y permitir que el agente vuelva con sugerencias proactivas, todo desde la interfaz.</p>
-<div aria-label="Progreso del módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-3" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-3" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t33-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- configurar el SO</span></div></button><div class="topic-explanation px-6 pb-4" id="t33-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Transformar el agente genérico en un sistema a tu medida: qué recuerda, cómo actúa y qué sabe hacer.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es lo que distingue un «chatbot» de un SO de IA personal.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">El agente recuerda algo tuyo y actúa con la persona definida.</p></div></div></div></div>
@@ -362,12 +362,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-3')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-3.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.4 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-4" data-inema-track="3" id="modulo-3-4">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-4" data-arckhe-track="3" id="modulo-3-4">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.4</span><span class="text-xs text-neutral-500">~35 min</span></div>
 <h3 class="text-2xl font-bold mb-2">🔌 Proyecto 4: GitHub y documentos</h3>
 <p class="text-neutral-400 text-sm mb-3">Darle fuentes al agente: conectar GitHub, dejar que lea tus documentos, pedirle algo sobre el repo/archivo y mantener todo en Vault porque son datos propietarios.</p>
-<div aria-label="Progreso del módulo 3.4" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-4" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.4" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-4" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t34-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- conectar fuentes</span></div></button><div class="topic-explanation px-6 pb-4" id="t34-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Conecta el agente a tus fuentes de información —código y documentos— para que pueda operar sobre ellas.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Y es lo que saca al agente del vacío y lo pone a trabajar con TU material.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">El agente responde basándose en algo que solo está en tu repo/doc.</p></div></div></div></div>
@@ -380,12 +380,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-4')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-4.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.5 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-5" data-inema-track="3" id="modulo-3-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-5" data-arckhe-track="3" id="modulo-3-5">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.5</span><span class="text-xs text-neutral-500">~30 min</span></div>
 <h3 class="text-2xl font-bold mb-2">♻️ Proyecto 5: Background agents 24/7 a $0</h3>
 <p class="text-neutral-400 text-sm mb-3">Dejar agentes trabajando todo el tiempo: programar con <code>hermes cron</code>, entender por qué el costo es $0, mantenerlo en Vault y monitorearlo con status/doctor.</p>
-<div aria-label="Progreso del módulo 3.5" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-5" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.5" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-5" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t35-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- agentes en ejecución permanente</span></div></button><div class="topic-explanation px-6 pb-4" id="t35-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Tener agentes que ejecuten tareas en segundo plano, de forma programada, todo el tiempo.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es una ventaja única del modelo local: en la nube costaría caro.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">Hay una tarea programada que se activa sola.</p></div></div></div></div>
@@ -398,12 +398,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-5')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-5.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.6 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-6" data-inema-track="3" id="modulo-3-6">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-6" data-arckhe-track="3" id="modulo-3-6">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.6</span><span class="text-xs text-neutral-500">~30 min</span></div>
 <h3 class="text-2xl font-bold mb-2">🔄 Proyecto 6: Alternar Vault, Connected y Cloud</h3>
 <p class="text-neutral-400 text-sm mb-3">Configurar el flujo híbrido: datos sensibles en Vault, equilibrio en Connected, calidad en Cloud, y pedir el cambio en lenguaje natural ("envía este al privado").</p>
-<div aria-label="Progreso del módulo 3.6" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-6" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.6" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-6" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t36-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- definir el guion según la sensibilidad</span></div></button><div class="topic-explanation px-6 pb-4" id="t36-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Definir qué modo usar para cada tarea, según la sensibilidad de los datos y la calidad necesaria.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Y es lo que te saca de «todo local» o «todo en la nube» y te da lo mejor de ambos.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">Puedes decir qué modo debe usar cada tarea.</p></div></div></div></div>
@@ -416,12 +416,12 @@
 <div class="p-4 bg-dark-700/30 flex justify-start space-x-3"><button class="px-4 py-2 text-sm bg-dark-600 hover:bg-dark-500 rounded-lg transition-colors" onclick="openModal('modal-3-6')">Ver en modal</button><a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-6.html">Ver completo</a></div>
 </div>
 <!-- MODULO 3.7 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-7" data-inema-track="3" id="modulo-3-7">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-arckhe-module="3-7" data-arckhe-track="3" id="modulo-3-7">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.7</span><span class="text-xs text-neutral-500">~25 min</span></div>
 <h3 class="text-2xl font-bold mb-2">📱 Proyecto 7: Hermes en el celular desde cualquier lugar</h3>
 <p class="text-neutral-400 text-sm mb-3">Lleva el agente en el bolsillo: habla con él por Telegram, desde cualquier lugar, manteniendo la privacidad, con las precauciones de red y acceso. Es el cierre del curso.</p>
-<div aria-label="Progreso del módulo 3.7" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-inema-meter="modulo:3-7" role="progressbar"><div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span></div>
+<div aria-label="Progreso del módulo 3.7" aria-valuemax="100" aria-valuemin="0" class="max-w-xs" data-arckhe-meter="modulo:3-7" role="progressbar"><div class="arckhe-bar h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="arckhe-bar__fill h-full bg-purple-500" data-arckhe-meter-fill="" style="width:0%"></div></div><span class="text-xs text-neutral-500"><span data-arckhe-meter-frac="">0 de 6</span> · <span data-arckhe-meter-pct="">0%</span></span></div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item"><button aria-controls="t37-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)"><span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🎯</span><div><span class="font-medium">Objetivo</span><span class="text-neutral-500 text-sm ml-2">- acceder desde el celular, en privado</span></div></button><div class="topic-explanation px-6 pb-4" id="t37-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9"><div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Hablar con tu agente local desde el celular, estés donde estés, sin perder la privacidad.</p></div><div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Y es lo que transforma al agente de «cosa del escritorio» en un asistente siempre disponible.</p></div><div><span class="text-purple-400 font-semibold">Cómo verificar:</span><p class="text-neutral-300 text-sm">Envías un mensaje desde el celular y el agente responde.</p></div></div></div></div>
@@ -443,7 +443,7 @@
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🔒 Agente Hermes + Ollama — Tu SO de IA 100% privado</p>
-<p>Ruta 3 · Proyectos · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Ruta 3 · Proyectos · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a> · 2026</p>
 </div>
 </footer>
 <!-- MODAIS (iframe) -->
@@ -467,13 +467,13 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHé AI&&ARCKHé AI.setPref){ ARCKHé AI.setPref('theme', html.classList.contains('dark')?'arckhe-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ const f=m.querySelector('iframe'); if(f && !f.src && f.dataset.src){ f.src=f.dataset.src; } m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
     document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
   </script>
 <script src="../../../assets/learn.js"></script>
-<script>if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }</script>
+<script>if (window.ARCKHé AI && typeof window.ARCKHé AI.init === 'function') { window.ARCKHé AI.init(); }</script>
 </body>
 </html>

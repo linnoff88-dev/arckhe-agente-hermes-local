@@ -1,8 +1,8 @@
 # 🔒 Agente Hermes + Ollama — Seu SO de IA 100% Privado
 
-Curso prático do [INEMA.CLUB](https://inema.club) sobre rodar um **agente de IA completo e privado** na sua própria máquina, com **Ollama** — sem mensalidade, sem rate limit, funciona offline e nenhum dado sai de casa.
+Curso prático do [ARCKHé AI.CLUB](https://linnoff88-dev.github.io) sobre rodar um **agente de IA completo e privado** na sua própria máquina, com **Ollama** — sem mensalidade, sem rate limit, funciona offline e nenhum dado sai de casa.
 
-**Acesse:** https://inematds.github.io/agente-hermes-local/
+**Acesse:** https://linnoff88-dev.github.io/agente-hermes-local/
 
 ## Trilhas
 
@@ -20,4 +20,4 @@ Marcar-lido por seção, progresso por módulo/trilha/curso, anotação e highli
 
 ---
 
-Comandos e telas reais do vídeo-base. Padrão visual INEMA · 2026.
+Comandos e telas reais do vídeo-base. Padrão visual ARCKHé AI · 2026.
