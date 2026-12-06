@@ -2,7 +2,7 @@
 
 # 🔒 Agente Hermes + Ollama — Seu SO de IA 100% Privado
 
-Curso prático do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-hermes-local) sobre rodar um **agente de IA completo e privado** na sua própria máquina, com **Ollama** — sem mensalidade, sem rate limit, funciona offline e nenhum dado sai de casa.
+Curso prático do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-agente-hermes-local/) sobre rodar um **agente de IA completo e privado** na sua própria máquina, com **Ollama** — sem mensalidade, sem rate limit, funciona offline e nenhum dado sai de casa.
 
 **Acesse:** https://linnoff88-dev.github.io/arckhe-agente-hermes-local/
 
